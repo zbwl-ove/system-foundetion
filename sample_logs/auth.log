@@ -1,0 +1,16 @@
+cat << 'EOF' > sample_logs/auth.log
+Nov 27 08:12:01 kali-host CRON[1420]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 27 08:12:01 kali-host CRON[1420]: pam_unix(cron:session): session closed for user root
+Nov 27 09:15:22 kali-host sshd[2105]: Accepted publickey for admin from 192.168.1.45 port 51422 ssh2: RSA SHA256:xYz123AbC456
+Nov 27 09:15:22 kali-host sshd[2105]: pam_unix(sshd:session): session opened for user admin(uid=1000) by (uid=0)
+Nov 27 09:18:04 kali-host sudo:    admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Nov 27 09:18:04 kali-host sudo: pam_unix(sudo:session): session opened for user root(uid=0) by admin(uid=1000)
+Nov 27 10:02:11 kali-host sshd[2341]: Failed password for invalid user guest from 203.0.113.88 port 44102 ssh2
+Nov 27 10:02:14 kali-host sshd[2341]: Failed password for invalid user guest from 203.0.113.88 port 44102 ssh2
+Nov 27 10:02:17 kali-host sshd[2341]: Failed password for root from 203.0.113.88 port 44105 ssh2
+Nov 27 10:02:19 kali-host sshd[2341]: Failed password for root from 203.0.113.88 port 44105 ssh2
+Nov 27 10:02:21 kali-host sshd[2341]: Failed password for root from 203.0.113.88 port 44105 ssh2
+Nov 27 10:02:22 kali-host sshd[2341]: Connection closed by authenticating user root 203.0.113.88 port 44105 [preauth]
+Nov 27 10:45:09 kali-host sshd[2510]: Accepted password for developer from 10.0.0.12 port 60112 ssh2
+Nov 27 10:45:09 kali-host sshd[2510]: pam_unix(sshd:session): session opened for user developer(uid=1001) by (uid=0)
+EOF
